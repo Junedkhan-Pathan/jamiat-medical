@@ -1,0 +1,41 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+yarn.lock
+package-lock.json
+.env
+
+.agent
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+devextreme-license.ts
+public/occt-import-js.wasm
+public/version.json
+
+# Vite CPU profile
+vite-profile-0.cpuprofile
+
+# Warp documentation file
+WARP.md
+
+
+# Codex
+AGENTS.md
